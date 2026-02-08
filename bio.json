@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "Ashutosh Kumar",
+  "description": "Engineering student",
+  "sections": [
+    {
+      "title": "About Me",
+      "type": "text",
+      "content": "Just a guy"
+    },
+    {
+      "title": "Socials",
+      "type": "links",
+      "links": [
+        {
+          "title": "Website",
+          "url": "https://dlc.earth"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/ako256"
+        },
+        {
+          "title": "Instagram",
+          "url": "https://instagram.com/dlc.earth"
+        }
+      ]
+    }
+  ]
+}
